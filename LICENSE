@@ -1,0 +1,242 @@
+================================================================================
+  mruopus.dll v1.4.0.0 — ライセンス
+  Copyright (C) 2025 ALC Software Laboratory. All rights reserved.
+================================================================================
+
+
+■ ライセンス種別: フリーウェア (Freeware)
+────────────────────────────────────────────────────────────────────────────────
+
+  mruopus.dll は、フリーウェアとして無償で配布されています。
+  ただし、著作権は ALC Software Laboratory に帰属します。
+
+
+■ 利用可否の概要
+────────────────────────────────────────────────────────────────────────────────
+
+  ✔ 許可されること:
+      ・個人・法人問わず無償で使用できます
+      ・商用アプリケーション・ゲーム・ツールへの組み込みが可能です
+      ・再生・エンコードした Opus ファイルは、本 DLL を使う方が自由に利用できます
+      ・ウェブサイト・ブログ等でのソフトウェア紹介が可能です
+
+  ✖ 禁止されること:
+      ・本 DLL を単体または同梱する形で有償販売・販売目的で配布すること
+      ・本 DLL の改変、逆コンパイル、リバースエンジニアリング
+      ・当方（ALC Software Laboratory）の許可なく本 DLL を第三者に再配布すること
+      ・本 DLL を自作と偽ること
+
+
+================================================================================
+  使用許諾契約書
+================================================================================
+
+  mruopus.dll 使用許諾契約書
+
+  Copyright (C) 2025 ALC Software Laboratory. All rights reserved.
+
+  本ソフトウェア「mruopus.dll」(以下「本 DLL」)を使用される前に、
+  本契約の内容をよくお読みください。本 DLL を使用した時点で、
+  本契約のすべての条件に同意したものとみなされます。
+
+  第 1 条 (使用許諾)
+
+      ALC Software Laboratory（以下「当方」）は、本契約の条件のもとで、
+      本 DLL を個人または法人が非営利・営利を問わず使用することを
+      無償で許諾します。ただし、著作権は当方に帰属します。
+
+  第 2 条 (禁止事項)
+
+      本 DLL を使う方（本 DLL を組み込む制作者・開発者など）は、以下の行為を行うことができません。
+
+      (1) 本 DLL を単体または同梱する形で有償販売、または販売目的で配布すること。
+      (2) 本 DLL を改変、逆コンパイル、リバースエンジニアリングすること。
+      (3) 当方の書面による許可なく、本 DLL を第三者に再配布すること。
+      (4) 本 DLL を自ら開発したと偽り、第三者に提供すること。
+
+  第 3 条 (免責事項)
+
+      本 DLL は「現状のまま (AS IS)」で提供されます。当方は、
+      本 DLL の使用または使用不能から生じるいかなる損害についても、
+      直接的・間接的・付随的・特別損害を含め、一切責任を負いません。
+
+      本 DLL を使用して再生・生成したファイルについて、
+      当方は何ら保証をせず、それらの利用に伴う問題について責任を負いません。
+
+  第 4 条 (著作権)
+
+      本 DLL およびドキュメントの著作権は、ALC Software Laboratory に
+      帰属します。本契約により、著作権が移転するものではありません。
+
+  第 5 条 (準拠法)
+
+      本契約は日本国法に準拠し、日本国法に従って解釈されます。
+
+
+================================================================================
+  使用サードパーティーライブラリ
+================================================================================
+
+  本 DLL は以下のオープンソースライブラリを使用しています。
+
+  ┌──────────────────────────┬──────────┬───────────────┐
+  │ ライブラリ               │バージョン│ ライセンス    │
+  ├──────────────────────────┼──────────┼───────────────┤
+  │ libopus                  │ 1.4      │ BSD 3-Clause  │
+  │ libopusfile              │ 0.12     │ BSD 3-Clause  │
+  │ libogg                   │ 1.3.5    │ BSD 3-Clause  │
+  └──────────────────────────┴──────────┴───────────────┘
+
+
+--------------------------------------------------------------------------------
+  libopus — BSD 3-Clause License
+--------------------------------------------------------------------------------
+
+  Copyright 2001-2011 Xiph.Org, Skype Limited, Octasic,
+                      Jean-Marc Valin, Timothy B. Terriberry,
+                      CSIRO, Gregory Maxwell, Mark Borgerding,
+                      Erik de Castro Lopo
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions are met:
+
+  - Redistributions of source code must retain the above copyright notice,
+    this list of conditions and the following disclaimer.
+
+  - Redistributions in binary form must reproduce the above copyright notice,
+    this list of conditions and the following disclaimer in the documentation
+    and/or other materials provided with the distribution.
+
+  - Neither the name of Internet Society, IETF or IETF Trust, nor the names
+    of specific contributors, may be used to endorse or promote products
+    derived from this software without specific prior written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+  AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+  IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+  ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE
+  LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+  CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+  SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+  INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+  CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+  ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+  POSSIBILITY OF SUCH DAMAGE.
+
+
+--------------------------------------------------------------------------------
+  libopusfile — BSD 3-Clause License
+--------------------------------------------------------------------------------
+
+  Copyright (c) 1994-2013 Xiph.Org Foundation and contributors
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions are met:
+
+  - Redistributions of source code must retain the above copyright notice,
+    this list of conditions and the following disclaimer.
+
+  - Redistributions in binary form must reproduce the above copyright notice,
+    this list of conditions and the following disclaimer in the documentation
+    and/or other materials provided with the distribution.
+
+  - Neither the name of the Xiph.org Foundation nor the names of its
+    contributors may be used to endorse or promote products derived from this
+    software without specific prior written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+  AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+  IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+  ARE DISCLAIMED. IN NO EVENT SHALL THE FOUNDATION OR CONTRIBUTORS BE LIABLE
+  FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+  DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+  SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+  CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+  OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+--------------------------------------------------------------------------------
+  libogg — BSD 3-Clause License
+--------------------------------------------------------------------------------
+
+  Copyright (c) 2002, Xiph.org Foundation
+
+  Redistribution and use in source and binary forms, with or without
+  modification, are permitted provided that the following conditions are met:
+
+  - Redistributions of source code must retain the above copyright notice,
+    this list of conditions and the following disclaimer.
+
+  - Redistributions in binary form must reproduce the above copyright notice,
+    this list of conditions and the following disclaimer in the documentation
+    and/or other materials provided with the distribution.
+
+  - Neither the name of the Xiph.org Foundation nor the names of its
+    contributors may be used to endorse or promote products derived from this
+    software without specific prior written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+  AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+  IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+  ARE DISCLAIMED. IN NO EVENT SHALL THE FOUNDATION OR CONTRIBUTORS BE LIABLE
+  FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+  DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+  SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+  CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+  OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+================================================================================
+  本 DLL を使用する際のライセンス表記について
+================================================================================
+
+  本 DLL（mruopus.dll）をアプリケーションやゲームに組み込んで配布する場合は、
+  以下の表記を README・ライセンスドキュメント等に含めてください。
+
+
+  ────────────────────────────────────────────────────────────────────────────────
+  【mruopus.dll の表記例】
+  ────────────────────────────────────────────────────────────────────────────────
+
+  [ mruopus.dll ]
+      Ogg Opus playback and encoding DLL
+      Features: BGM / SE / crossfade / A-B repeat / fade / cue points /
+                comment extraction / playback rate control
+      Includes SIMD optimizations using MMX / SSE2 / AVX2 / AVX512
+      for high-performance PCM processing
+      Copyright (c) 2025, ALC Software Laboratory
+
+
+  ────────────────────────────────────────────────────────────────────────────────
+  【Ogg / Opus ライブラリの表記例】
+  ────────────────────────────────────────────────────────────────────────────────
+
+  本 DLL は内部で libopus / libopusfile / libogg（いずれも BSD 3-Clause License）を
+  使用しています。これらのライブラリを間接的に使用することになるため、
+  配布物のライセンスドキュメントに以下の著作権表記を含めることを推奨します。
+
+  [ libopus ]
+      Copyright 2001-2011 Xiph.Org, Skype Limited, Octasic,
+                          Jean-Marc Valin, Timothy B. Terriberry,
+                          CSIRO, Gregory Maxwell, Mark Borgerding,
+                          Erik de Castro Lopo
+      License: BSD 3-Clause
+      https://opus-codec.org/
+
+  [ libopusfile ]
+      Copyright (c) 1994-2013 Xiph.Org Foundation and contributors
+      License: BSD 3-Clause
+      https://opus-codec.org/
+
+  [ libogg ]
+      Copyright (c) 2002, Xiph.org Foundation
+      License: BSD 3-Clause
+      https://www.xiph.org/ogg/
+
+
+================================================================================
+  ALC Software Laboratory
+  Copyright (C) 2025 ALC Software Laboratory. All rights reserved.
+================================================================================
