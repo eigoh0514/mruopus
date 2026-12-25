@@ -3,7 +3,7 @@
 Ogg Opus（`.opus`）のサウンドを再生・書き出す Windows 用の DLL です。C の関数（`extern "C"`）で呼び出せるので、C / C++ のほか、DLL を読み込める言語から使えます。
 ALC Software Laboratory（ALCSoftLab）が無料で配布しています。
 
-- 今の版: **1.4.0.0**（2026-12-20）
+- 今の版: **1.5.0.0**（2026-12-26）
 - ダウンロード: このリポジトリの [Releases](../../releases)
 - 変更の履歴: [CHANGELOG.md](CHANGELOG.md)
 - サイト: https://alcsoftlab.com/tools/mruopus
@@ -86,7 +86,7 @@ Copyright (C) ALC Software Laboratory. All Rights Reserved.
 
 | どこから | ファイル |
 |---|---|
-| このリポジトリの [Releases](../../releases)（v1.4.0.0） | `mruopus_1_4_0_0_GitHub.zip`（553,903 バイト。SHA-256 `75f95c4921a090d1e8faf9975f7447cd5e7d90f6d0527446acef899d5def6cc9`） |
+| このリポジトリの [Releases](../../releases)（v1.5.0.0） | `mruopus_1_5_0_0_GitHub.zip`（554,013 バイト。SHA-256 `ca09b54bee4e65a873c96a040c9f7228ed775846b51ecd299025d11e85ba282c`） |
 | サイト（見本のサウンドあり） | https://alcsoftlab.com/tools/mruopus |
 
 同じ所にある `.sha256.txt` で、ファイルが壊れていないかを確かめられます（PowerShell の `Get-FileHash <zip> -Algorithm SHA256`）。
